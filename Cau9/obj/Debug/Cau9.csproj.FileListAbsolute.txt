@@ -1,0 +1,11 @@
+C:\LAB_IT008\LAB3\Cau9\bin\Debug\Cau9.exe.config
+C:\LAB_IT008\LAB3\Cau9\bin\Debug\Cau9.exe
+C:\LAB_IT008\LAB3\Cau9\bin\Debug\Cau9.pdb
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.csproj.AssemblyReference.cache
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.Form1.resources
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.Properties.Resources.resources
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.csproj.GenerateResource.cache
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.csproj.CoreCompileInputs.cache
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.exe
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.pdb
+C:\LAB_IT008\LAB3\Cau9\obj\Debug\Cau9.exe.config
